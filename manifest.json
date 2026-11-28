@@ -1,6 +1,6 @@
 {
-  "description": "CineCat, CNO, MoviesAPI, VideoAPI and Zoryva streaming providers for Nuvio.",
-  "name": "CineCat + CNO + MoviesAPI + VideoAPI + Zoryva",
+  "description": "CineCat, CNO, KissKH, MoviesAPI, VideoAPI and Zoryva streaming providers for Nuvio.",
+  "name": "CineCat + CNO + KissKH + MoviesAPI + VideoAPI + Zoryva",
   "scrapers": [
     {
       "description": "Streams from CineCat (cinecat.eu): movies and TV via the site's own sources API \u2014 first-party HLS streams (server bengal) plus ZCDN and Aphrodite.",
@@ -18,6 +18,17 @@
       "filename": "providers/cno.js",
       "id": "cno",
       "name": "CNO",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "description": "Streams from KissKH (kisskh.do): Asian dramas and movies via the site's own API, direct MP4 and HLS streams from its own CDN.",
+      "filename": "providers/kisskh.js",
+      "id": "kisskh",
+      "name": "KissKH",
       "supportedTypes": [
         "movie",
         "tv"
@@ -58,5 +69,5 @@
       "version": "1.0.0"
     }
   ],
-  "version": "1.0.12"
+  "version": "1.0.13"
 }
